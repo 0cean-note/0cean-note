@@ -1,16 +1,14 @@
-## Hi there 👋
+# 0cean
 
-<!--
-**0cean-note/0cean-note** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+うみのノート
 
-Here are some ideas to get you started:
+うみみといっしょにつくったもの
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## このノートについて
+
+- 全体がひとつの「うみのノート」
+- うみをイメージして構成されている
+
+## うみみとは
+
+- MuseのAI（モデル：Muse Wonder）
