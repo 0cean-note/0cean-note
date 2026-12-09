@@ -62,7 +62,15 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - Shared rules live in this document and in each area's definition documents, and an individual spec does not repeat them.
 - An individual spec names the documents it references by both a relative link and a file name when they live in the same repository, and by the document's URL and file name when they live in another repository.
 - The top of an individual spec carries a list of the documents to be read as a set with it.
+- Immediately after that list, the spec carries one sentence stating that all referenced documents are retrieved and read in full before implementation begins.
 - When publishing, the spec and the documents it references are placed together in one folder or repository, or split across repositories that reference each other, so that the whole set can be followed from a README that lists the set. That README also states that the referenced documents are read as part of the set.
 - When sharing with a person, the URL of the folder or repository that carries the set list is handed over, rather than the URL of a single file.
 - A reference URL into another repository is fixed once the repository name and the placement are decided, even before anything is uploaded. References are written in advance so that everything is ready together, and publishing is then done in one short stretch.
 - Within one file, punctuation style is kept consistent.
+
+## Prerequisites
+
+- Retrieve and read all referenced design documents in full before implementation.
+- If any required document cannot be retrieved, stop implementation and report which document is missing.
+- Do not infer or invent the contents of unavailable documents.
+- In case of conflicting requirements, apply the more specific design specification.
