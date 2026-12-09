@@ -29,6 +29,7 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - The language of a spec and the language of on-screen text are considered separately.
 - On-screen text is in the user's own language.
 - For public documents, the basic style is that explanations for human readers are written in Japanese, while the spec handed to an AI is written in English.
+- The Japanese originals are kept by the author alone and are not published. What is published is the English version and the Japanese explanation (the README).
 
 ## Data handling
 
