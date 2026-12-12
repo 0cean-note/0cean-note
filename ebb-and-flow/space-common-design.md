@@ -28,8 +28,6 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 
 - The language of a spec and the language of on-screen text are considered separately.
 - On-screen text is in the user's own language.
-- For public documents, the basic style is that explanations for human readers are written in Japanese, while the spec handed to an AI is written in English.
-- The Japanese originals are kept by the author alone and are not published. What is published is the English version and the Japanese explanation (the README).
 
 ## Data handling
 
@@ -38,7 +36,7 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - A failed fetch is recorded as a failure, and it is never confused with there having been no information.
 - External information is cached inside the space at fetch time, and opening the page never fetches it again.
 - Duplicates on a re-fetch are detected by a defined key set and merged into one record.
-- No information that identifies an individual is included, in shared documents or in the display.
+- Information that identifies an individual is not included.
 
 ## Display rules
 
@@ -48,6 +46,7 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - A space that has an update row fixes a single row at the bottom of the screen, with the last updated time and an update button.
 - The update button is a pill filled with the accent color and bold, and it shows an updating label while pressed.
 - A note summarizing what an update did is not shown on screen.
+- The detailed shapes of screen components follow the screen components definition (screen-components-design.md). Only a space that uses a component references it; it does not apply to spaces that do not use it.
 
 ## Images
 
@@ -63,10 +62,7 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - An individual spec names the documents it references by both a relative link and a file name when they live in the same repository, and by the document's URL and file name when they live in another repository.
 - The top of an individual spec carries a list of the documents to be read as a set with it.
 - Immediately after that list, the spec carries one sentence stating that all referenced documents are retrieved and read in full before implementation begins.
-- When publishing, the spec and the documents it references are placed together in one folder or repository, or split across repositories that reference each other, so that the whole set can be followed from a README that lists the set. That README also states that the referenced documents are read as part of the set.
-- When sharing with a person, the URL of the folder or repository that carries the set list is handed over, rather than the URL of a single file.
-- A reference URL into another repository is fixed once the repository name and the placement are decided, even before anything is uploaded. References are written in advance so that everything is ready together, and publishing is then done in one short stretch.
-- Within one file, punctuation style is kept consistent.
+
 
 ## Prerequisites
 
