@@ -15,6 +15,6 @@ Rules shared by spaces that have a calendar (event calendars, record calendars, 
 
 - The list sits below the calendar and is narrowed to items that fall within the displayed week or month.
 - The list heading follows the display unit, such as events of this week or events of this month, and the count is shown next to it in a pale color. Other section headings use the same size and spacing.
-- While a date is selected, only that day's items are shown, and the period list is hidden. Switching the display unit (week and month) clears the selection and returns to the list. Moving to the previous or next week does not clear the selection.
+- While a date is selected, only that day's items are shown, and the period list is hidden. Switching the display unit (week and month) clears the selection and returns to the list. Moving to the previous or next week does not clear the selection. Moving to the previous or next month while in month view clears the selection and returns to the month list.
 - In the detail shown while a date is selected, swiping left or right moves to the previous or next day.
 - When an image is shown, its size is decided by each space.
