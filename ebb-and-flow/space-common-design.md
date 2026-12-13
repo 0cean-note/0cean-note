@@ -6,7 +6,7 @@ Rules that belong to one specific area only are placed in that area's own defini
 
 ## Assumptions
 
-- A space assumes an environment where the owner can talk with an AI assistant in chat.
+- A space assumes an environment where the owner can talk with an assistant in chat.
 - The assistant may receive what the owner says in chat and call the space's actions to record or collect information.
 - A space must still work on its own, with its basic functions completable from the page alone, even when the assumed operation is not available.
 
