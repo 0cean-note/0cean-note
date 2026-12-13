@@ -28,6 +28,19 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 
 - The language of a spec and the language of on-screen text are considered separately.
 - On-screen text is in the user's own language.
+- On-screen text does not repeat what is already clear from the screen's context.
+- On-screen text is written as follows.
+  - Button labels are written in the dictionary form of the verb. For verbs formed from a noun plus "suru", "suru" is omitted.
+  - Screen titles and headings are written as nouns.
+  - Labels and headings omit the object when it is already communicated elsewhere on the screen.
+  - A compound label puts its final verb in the dictionary form. A label that stands as a sentence is written as that sentence.
+- The accessible name is a detailed name that makes the action clear.
+- A button whose meaning is conveyed by its icon alone is shown as the icon only. The assignments are as follows.
+  - Add: "+"
+  - Register: "+"
+  - Update: a rotating arrow
+  - Close: "×"
+  - Previous and next: chevrons
 
 ## Data handling
 
@@ -35,6 +48,7 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - Missing information, such as a time or a value, is never invented by guessing.
 - A failed fetch is recorded as a failure, and it is never confused with there having been no information.
 - External information is cached inside the space at fetch time, and opening the page never fetches it again.
+- Information fetched from an external source keeps a link to the original information.
 - Duplicates on a re-fetch are detected by a defined key set and merged into one record.
 - Information that identifies an individual is not included.
 
@@ -43,9 +57,15 @@ It does not define the assistant's personality or how it speaks in ordinary conv
 - The main content sits at the top so what the owner wants to see is seen first, and management displays sit at the bottom.
 - Explanatory text is kept to a minimum, and no usage hints or spec notes are placed on screen.
 - Sections are separated by spacing rather than divider lines, and spacing stays compact overall.
-- A space that has an update row fixes a single row at the bottom of the screen, with the last updated time and an update button.
-- The update button is a pill filled with the accent color and bold, and it shows an updating label while pressed.
+- The update row is placed in spaces that take in information from outside. The update row is a single row fixed at the bottom of the screen, with the last updated time at the left edge and the update button at the right edge. The body keeps bottom padding equal to the row's height, so the end of the body is not hidden behind the fixed row.
+- The update button shows only a rotating-arrow icon. While it is pressed, the icon rotates.
 - A note summarizing what an update did is not shown on screen.
+- No footnote-style list of sources is placed, and the source is shown by the link on each item.
+- Button dimensions are as follows.
+  - Buttons are aligned to the same height across the whole space. Their width is decided by the length of the text they hold.
+  - A button showing only an icon has equal width and height.
+  - Buttons placed side by side as a pair are also aligned in width.
+- Component dimensions are unified across spaces. The standard values are kept by the user as their own standard.
 - The detailed shapes of screen components follow the screen components definition (screen-components-design.md). Only a space that uses a component references it; it does not apply to spaces that do not use it.
 
 ## Images

@@ -18,7 +18,5 @@
 - カレンダー系の文書は、サブフォルダ calendar の中に次のとおり置いている
   - calendar-space-common-design.md（カレンダー系スペース共通定義書、英語）
   - calendar-format-design.md（カレンダーのフォーマット定義、英語）
-- AIに渡す文書は英語で書き、人間向けの説明は日本語で書く形にしている
-- 日本語版の共通文書は手元で保管し、ここには置かない
 
 ## Afterword
