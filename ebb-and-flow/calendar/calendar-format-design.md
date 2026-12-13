@@ -9,11 +9,12 @@ This definition also applies to each space's individual spec where relevant. Whe
 - Week view and month view can be switched. The toggle order is unified as week, then month.
 - The default display unit is decided by each space that uses the calendar.
 - Swiping left or right also switches the week or month, linked to the display unit. It reacts only to a clearly horizontal movement, so that it is not mistaken for vertical scrolling or a tap.
+- Moving the week forward or back keeps the selected weekday.
 - Movement is also possible with the previous and next buttons and with the today / this week (this month) button.
 
 ## Header
 
-- The heading has two lines: the year on the first line (small, bold), and the period on the second line (larger than the year, bold). The period uses slash separators and shows no weekday names, because the weekdays appear on the grid side. In week view it looks like 2026/11/29-12/5, and in month view it shows the whole month, like 2026/12/1-12/31.
+- The heading has two lines: the year on the first line (small, bold), and the period on the second line (larger than the year, bold). The period uses slash separators and shows no weekday names, because the weekdays appear on the grid side. In week view it looks like 2026/11/29-12/5, and in month view it shows the whole month, like 2026/12/1-12/31. For a week that crosses a year boundary, the year is also shown on the end date, like 2026/12/27-2027/1/2.
 - The layout is a single row: a date block on the left (the year line plus the period line), and a control group on the right. The whole row is aligned to the top, with a gap between the date block and the control group.
 - The control group is ordered as follows: the previous button, the this week / today button, the next button, and the week / month toggle. The group sits slightly lower than the date block, and the toggle sits slightly apart from the other buttons.
 - The controls in the group are aligned to the same height. The week / month toggle is aligned by the height including its outer frame.
@@ -39,12 +40,6 @@ This definition also applies to each space's individual spec where relevant. Whe
 - The legend is kept inside the calendar frame, below the grid and inside the border. Inside the frame, a thin divider line is drawn above it, with a little space.
 - The legend text is small, and its dots are slightly larger than the marks inside the cells.
 - The legend is kept brief, and no supplementary explanation is attached to it.
-
-## Linkage with the list
-
-- The list below the calendar is narrowed to items that fall within the displayed week or month.
-- The list heading follows the display unit, such as events of this week or events of this month, and the count is shown next to it in a pale color. Other section headings use the same size and spacing.
-- While a date is selected, only that day's items are shown, and the week or month list is hidden. Switching the week or month clears the date selection and returns to the week or month list.
 
 ## Date notation
 
