@@ -14,9 +14,7 @@ Rules shared by spaces that have a calendar (event calendars, record calendars, 
 ## List
 
 - The list sits below the calendar and is narrowed to items that fall within the displayed week or month.
-- Items are split by role: the upcoming list shows only items whose milestone (a start, an end, a deadline, a release date, and similar points) falls in the period, and the ongoing list gathers items whose period is still continuing into a separate section, shown only once. The same item never appears in both lists.
-- In the detail shown when a day is tapped, only items that start or end on that day are shown. An item that is merely in the middle of its period on that day is not repeated under a separate heading.
-- While a date is selected, only that day's items are shown, and the period list is hidden. Switching the period clears the selection and returns to the list.
-- An item whose exact date is not yet known but whose month is known is gathered by month into a dedicated section, such as one for items with no fixed release date. It is not mixed into the calendar dots or the countdowns. When its date is fixed later, the month row is replaced by the fixed row.
-- Detailed text (descriptions) is not shown in the list. Keeping it as data is fine, but the display goes only as far as the kind badge, the title, the schedule, the countdown, and a link to the source information.
+- The list heading follows the display unit, such as events of this week or events of this month, and the count is shown next to it in a pale color. Other section headings use the same size and spacing.
+- While a date is selected, only that day's items are shown, and the period list is hidden. Switching the display unit (week and month) clears the selection and returns to the list. Moving to the previous or next week does not clear the selection. Moving to the previous or next month while in month view clears the selection and returns to the month list.
+- In the detail shown while a date is selected, swiping left or right moves to the previous or next day.
 - When an image is shown, its size is decided by each space.
